@@ -1,0 +1,43 @@
+# Office 檔案與暫存
+*.xlsm
+*.xlsx
+*.xls
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.pdf
+~$*
+
+# 月報原始資料（豁達人生原始內容，不適合公開）
+txt/
+images/
+選股名單/
+短期強勢型成長股/
+穩定型成長股/
+長期強勢型成長股/
+
+# 個人化輸出
+score_output_*.txt
+*.csv
+
+# DRAWBACKS（每期會更新，不推當期分析結果）
+drawbacks.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 編輯器 / IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Claude / AI tooling 暫存
+.claude/projects/
+.claude/cache/

@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(ls \"C:\\\\Users\\\\amau7\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\945c76dd-38e0-403c-b791-76138c3e634b\\\\1a7241b6-a2be-4e1a-9abe-8af7e61ec489\\\\skills\\\\\")",
+      "Bash(mkdir -p /c/Users/amau7/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/945c76dd-38e0-403c-b791-76138c3e634b/1a7241b6-a2be-4e1a-9abe-8af7e61ec489/skills/stock-analysis && ls /c/Users/amau7/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/945c76dd-38e0-403c-b791-76138c3e634b/1a7241b6-a2be-4e1a-9abe-8af7e61ec489/skills/skill-creator/)",
+      "Bash(python -m scripts.package_skill ../stock-analysis)",
+      "Bash(mkdir -p \"/c/Users/amau7/Desktop/選股/.claude/skills/stock-analysis\")",
+      "Bash(cp \"/c/Users/amau7/Desktop/選股/stock-analysis/SKILL.md\" \"/c/Users/amau7/Desktop/選股/.claude/skills/stock-analysis/SKILL.md\")",
+      "Bash(mkdir -p \"/c/Users/amau7/Desktop/選股/.claude/skills/stock-analysis-short-term\" && echo \"Done\")",
+      "Bash(mkdir -p \"/c/Users/amau7/Desktop/選股/.claude/skills/stock-analysis-stable\" && echo \"Done\")",
+      "Bash(Get-Content \"C:\\\\Users\\\\amau7\\\\Desktop\\\\選股\\\\txt\\\\9248567105.txt\" -Encoding UTF8)",
+      "Bash(python extract_drawbacks.py)",
+      "Bash(python extract_reviews.py)",
+      "Bash(python -)",
+      "Bash(python analyze_top20.py)",
+      "Bash(python score_top20.py \"選股名單\\\\圖表彙整_20260513_0938.xlsm\")",
+      "Bash(python score_top20.py \"C:\\\\Users\\\\amau7\\\\Desktop\\\\選股\\\\選股名單\\\\圖表彙整_20260513_0938.xlsm\")",
+      "Bash(dir \"C:\\\\Users\\\\amau7\\\\Desktop\\\\選股\\\\選股名單\")",
+      "Bash(python hockey_scan.py)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('score_top20.py', encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(python find_長期強勢型_images.py)",
+      "Bash(grep -l \"萬海\\(2615\\)_強勢型成長股_2020.3Q\" *.txt)",
+      "Bash(grep -l \"陽明\\(2609\\)_強勢型成長股\" *.txt)",
+      "Bash(grep -l \"長榮\\(2603\\)_強勢型成長股\" *.txt)",
+      "Bash(grep -l \"萬海\\(2615\\)_強勢型成長股_2021\" *.txt)",
+      "Bash(python diag_3006_8271.py)",
+      "Bash(chcp 65001)",
+      "Bash(python -X utf8 diag_3006_8271.py)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('score_top20.py', encoding='utf-8'\\).read\\(\\)\\); ast.parse\\(open\\('drawbacks.py', encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(python -c \"from drawbacks import DRAWBACKS; print\\(f'{len\\(DRAWBACKS\\)} 筆'\\); print\\(list\\(DRAWBACKS.keys\\(\\)\\)[:5]\\)\")",
+      "Bash(python _skill_restructure.py)"
+    ]
+  }
+}
